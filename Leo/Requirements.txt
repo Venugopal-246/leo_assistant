@@ -1,0 +1,37 @@
+# Core AI + LLM
+google-generativeai==0.8.3   # Gemini API
+
+# Speech Recognition
+SpeechRecognition==3.10.4
+openai-whisper==20231117     # If using Whisper STT (set USE_WHISPER_STT=True)
+pyaudio==0.2.14              # Microphone input
+
+# Text to Speech
+pyttsx3==2.90                # Offline fallback TTS
+deepgram-sdk==3.2.6          # Deepgram Aura TTS
+
+# System Utilities
+psutil==6.0.0                # CPU & RAM usage
+pycaw==20240210              # Windows audio control
+screen-brightness-control==0.22.2  # Screen brightness
+
+# Notifications & GUI
+winotify==1.1.0              # Windows toast notifications
+plyer==2.1.0                 # Cross-platform notifications
+
+# Web Access
+requests==2.32.3
+beautifulsoup4==4.12.3
+pywhatkit==5.4               # WhatsApp, YouTube, Google search automation
+wikipedia==1.4.0             # Wikipedia search
+pyjokes==0.6.0               # Random jokes
+
+# Image & Media
+Pillow==10.4.0               # Screenshots & image handling
+
+# Optional (for better audio playback & async handling)
+sounddevice==0.4.7
+simpleaudio==1.0.4
+
+# Utils
+colorama==0.4.6              # Colored terminal output

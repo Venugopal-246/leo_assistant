@@ -1,0 +1,96 @@
+=========================================================
+🦾 LEO Desktop Assistant – Setup Instructions
+=========================================================
+
+Thank you for downloading LEO, your AI-powered voice assistant.  
+Follow these steps to set it up on your computer:
+
+---------------------------------------------------------
+1. Requirements
+---------------------------------------------------------
+- Windows / Linux / Mac
+- Python 3.8 or higher
+- Microphone access
+- Internet connection
+
+---------------------------------------------------------
+2. Extract the Project
+---------------------------------------------------------
+1. Unzip the file "leo_assistant.zip".
+2. Open the extracted folder in Command Prompt (Windows) or Terminal (Linux/Mac).
+
+---------------------------------------------------------
+3. Create Virtual Environment (Optional)
+---------------------------------------------------------
+python -m venv venv
+
+Activate it:
+- Windows: venv\Scripts\activate
+- Linux/Mac: source venv/bin/activate
+
+---------------------------------------------------------
+4. Install Dependencies
+---------------------------------------------------------
+pip install -r requirements.txt
+
+If PyAudio fails on Windows:
+pip install pipwin
+pipwin install pyaudio
+
+---------------------------------------------------------
+5. Set API Keys
+---------------------------------------------------------
+LEO needs two free API keys:
+
+1. Gemini (Google Generative AI)
+   - Get it here: https://aistudio.google.com/
+
+2. Deepgram TTS (optional)
+   - Get it here: https://deepgram.com/
+
+Set them before running:
+
+Windows (CMD):
+set GEMINI_API_KEY=your_gemini_api_key
+set DEEPGRAM_API_KEY=your_deepgram_api_key
+
+Linux/Mac:
+export GEMINI_API_KEY=your_gemini_api_key
+export DEEPGRAM_API_KEY=your_deepgram_api_key
+
+---------------------------------------------------------
+6. Run LEO
+---------------------------------------------------------
+python main.py
+
+Say "Leo" followed by your command.
+
+---------------------------------------------------------
+7. Example Commands
+---------------------------------------------------------
+- Leo, what’s the weather in Delhi?
+- Leo, open YouTube
+- Leo, shutdown
+- Leo, tell me a joke
+- Leo, take a screenshot
+
+---------------------------------------------------------
+8. Optional Settings
+---------------------------------------------------------
+Inside main.py you can edit:
+
+USE_WHISPER_STT = False   # Use Whisper for local STT
+USE_DEEPGRAM_TTS = True   # Use Deepgram for AI voice
+WAKE_WORD = "leo"         # Change wake word
+
+---------------------------------------------------------
+✅ Done!
+---------------------------------------------------------
+Your AI assistant is ready 🎉
+
+Troubleshooting:
+- Check dependencies: pip install -r requirements.txt
+- Ensure microphone access is allowed
+- Verify your API keys
+
+Pro tip: You can also package LEO into an .exe using PyInstaller if you want to share it without requiring Python.
